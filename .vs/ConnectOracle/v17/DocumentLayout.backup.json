@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BMCSDL\\ConnectOracle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_hienthidulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_hienthidulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_hienthidulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_hienthidulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_hienthidulieu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_hienthidulieu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_main.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|D:\\BMCSDL\\ConnectOracle\\connectoracle\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|d:\\bmcsdl\\connectoracle\\connectoracle\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|D:\\BMCSDL\\ConnectOracle\\connectoracle\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|D:\\BMCSDL\\ConnectOracle\\connectoracle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9429B843-85DF-4021-8950-8588CC062D6B}|ConnectOracle\\ConnectOracle.csproj|solutionrelative:connectoracle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_HienThiDuLieu.Designer.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.Designer.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_HienThiDuLieu.Designer.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.Designer.cs",
+              "RelativeToolTip": "ConnectOracle\\Form_HienThiDuLieu.Designer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:23:04.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form_Main.Designer.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.Designer.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_Main.Designer.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.Designer.cs",
+              "RelativeToolTip": "ConnectOracle\\Form_Main.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA0wFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:22:06.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form_HienThiDuLieu.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_HienThiDuLieu.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.cs",
+              "RelativeToolTip": "ConnectOracle\\Form_HienThiDuLieu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwCQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:18:59.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form_HienThiDuLieu.cs [Design]",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_HienThiDuLieu.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_HienThiDuLieu.cs [Design]",
+              "RelativeToolTip": "ConnectOracle\\Form_HienThiDuLieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:18:44.034Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form_Main.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_Main.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.cs",
+              "RelativeToolTip": "ConnectOracle\\Form_Main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:16:55.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form_Main.cs [Design]",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Form_Main.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Form_Main.cs [Design]",
+              "RelativeToolTip": "ConnectOracle\\Form_Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:12:35.981Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Login.Designer.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.Designer.cs",
+              "RelativeToolTip": "ConnectOracle\\Login.Designer.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAowJ8AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T15:10:34.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Database.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Database.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Database.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Database.cs",
+              "RelativeToolTip": "ConnectOracle\\Database.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:43:35.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Login.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.cs",
+              "RelativeToolTip": "ConnectOracle\\Login.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwFIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:32:22.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Program.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Program.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Program.cs",
+              "RelativeToolTip": "ConnectOracle\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T17:23:50.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.cs",
+              "RelativeDocumentMoniker": "ConnectOracle\\Login.cs",
+              "ToolTip": "D:\\BMCSDL\\ConnectOracle\\ConnectOracle\\Login.cs [Design]",
+              "RelativeToolTip": "ConnectOracle\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T17:23:31.766Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
